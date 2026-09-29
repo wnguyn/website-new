@@ -41,7 +41,7 @@ function trackHtml(track) {
 		? `<span class="lastfm-cover-link"><img class="lastfm-cover" src="${escapeHtml(cover)}" alt="" loading="lazy" /></span>`
 		: '<span class="lastfm-cover"></span>';
 	const titleElement = url
-		? `<a class="lastfm-title" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a>`
+		? `<a class="lastfm-title" href="https://www.last.fm/user/MacintoshPlusSE" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a>`
 		: `<span class="lastfm-title">${escapeHtml(title)}</span>`;
 	return `${coverElement}
 		<span class="lastfm-info">
