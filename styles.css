@@ -1,8 +1,8 @@
 /* eventually i'll clean this some day... */
 
 @font-face {
-	font-family: "Figtree";
-	src: url("/fonts/Figtree.woff2") format("woff2");
+	font-family: "Lexend";
+	src: url("/fonts/Lexend.woff2") format("woff2");
 	font-weight: 100 900;
 	font-style: normal;
 	font-display: swap;
@@ -27,7 +27,7 @@
 
 html,
 body {
-	--default-sans-serif: "Figtree", "DejaVu Sans LGC", "M PLUS Rounded 1c", ui-sans-serif,
+	--default-sans-serif: "Lexend", "DejaVu Sans LGC", "M PLUS Rounded 1c", ui-sans-serif,
 		system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI",
 		"Roboto", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
 		"Segoe UI Symbol", "Noto Color Emoji";
@@ -103,7 +103,7 @@ h6 {
 	--lines: #4e4e4e;
 	--text: #1C0230;
 	--text-accented: #1C0230;
-	--font-geist-sans: "Figtree", "DejaVu Sans LGC", ui-sans-serif, system-ui, -apple-system,
+	--font-geist-sans: "Lexend", "DejaVu Sans LGC", ui-sans-serif, system-ui, -apple-system,
 		BlinkMacSystemFont, "Inter", "Segoe UI", "Roboto", sans-serif,
 		"Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
 		"Noto Color Emoji";
@@ -116,7 +116,7 @@ h6 {
 
 .pixel-display,
 h1 {
-	font-family: "Figtree", "DejaVu Sans LGC", monospace;
+	font-family: "Lexend", "DejaVu Sans LGC", monospace;
 	font-style: normal;
 	font-size: 32px;
 	font-synthesis: none;
@@ -430,7 +430,7 @@ a.grid-link:hover {
 	margin-top: 0.1rem;
 }
 
-.lastfm-track {
+.last-played-track {
 	display: flex;
 	align-items: center;
 	gap: 0.6rem;
@@ -440,7 +440,7 @@ a.grid-link:hover {
 	color: var(--text);
 }
 
-.lastfm-cover-link {
+.last-played-cover-link {
 	flex-shrink: 0;
 	display: block;
 	line-height: 0;
@@ -448,7 +448,7 @@ a.grid-link:hover {
 	height: 40px;
 }
 
-.lastfm-cover {
+.last-played-cover {
 	width: 40px;
 	height: 40px;
 	max-width: 40px;
@@ -457,7 +457,7 @@ a.grid-link:hover {
 	background-color: var(--backing);
 }
 
-.lastfm-info {
+.last-played-info {
 	display: flex;
 	flex-direction: column;
 	min-width: 0;
@@ -466,7 +466,7 @@ a.grid-link:hover {
 	color: var(--text);
 }
 
-.lastfm-title {
+.last-played-title {
 	color: var(--text-accented);
 	font-weight: 500;
 	white-space: nowrap;
@@ -475,11 +475,11 @@ a.grid-link:hover {
 	text-decoration: none;
 }
 
-.lastfm-title:hover {
+.last-played-title:hover {
 	text-decoration: underline;
 }
 
-.lastfm-meta {
+.last-played-meta {
 	font-size: 0.875rem;
 	opacity: 0.8;
 	white-space: nowrap;
@@ -487,50 +487,50 @@ a.grid-link:hover {
 	text-overflow: ellipsis;
 }
 
-div[data-lastfm] h3 {
+div[data-last-played] h3 {
 	font-weight: normal;
 }
 
-div[data-lastfm] {
+div[data-last-played] {
 	min-width: 0;
 }
 
-div[data-lastfm] .lastfm-toggle {
+div[data-last-played] .last-played-toggle {
 	color: var(--blue);
 	text-decoration: underline;
 }
 
-div[data-lastfm] .lastfm-track {
+div[data-last-played] .last-played-track {
 	padding: 0.3rem 0;
 	width: 100%;
 	min-width: 0;
 }
 
-div[data-lastfm] .lastfm-track[hidden] {
+div[data-last-played] .last-played-track[hidden] {
 	display: none;
 }
 
-div[data-lastfm] .lastfm-cover-link {
+div[data-last-played] .last-played-cover-link {
 	width: 36px;
 	height: 36px;
 }
 
-div[data-lastfm] .lastfm-cover {
+div[data-last-played] .last-played-cover {
 	width: 36px;
 	height: 36px;
 	max-width: 36px;
 }
 
-div[data-lastfm] .lastfm-info {
+div[data-last-played] .last-played-info {
 	flex: 1;
 	min-width: 0;
 }
 
-div[data-lastfm] .lastfm-title {
+div[data-last-played] .last-played-title {
 	font-size: 0.9rem;
 }
 
-div[data-lastfm] .lastfm-meta {
+div[data-last-played] .last-played-meta {
 	font-size: 0.8rem;
 }
 .posts {
@@ -566,7 +566,7 @@ div[data-lastfm] .lastfm-meta {
 }
 
 .posts .post .post-numeral {
-	font-family: "Figtree", "DejaVu Sans LGC", monospace;
+	font-family: "Lexend", "DejaVu Sans LGC", monospace;
 	font-style: italic;
 	font-synthesis: none;
 	font-size: 1.5rem;
@@ -579,7 +579,7 @@ div[data-lastfm] .lastfm-meta {
 .posts .post .title {
 	font-size: 1.5rem;
 	font-weight: 400;
-	font-family: "Figtree", "DejaVu Sans LGC", monospace;
+	font-family: "Lexend", "DejaVu Sans LGC", monospace;
 	font-style: italic;
 	font-synthesis: none;
 	line-height: 1.05;
@@ -590,7 +590,7 @@ div[data-lastfm] .lastfm-meta {
 	font-size: 0.875rem;
 }
 
-.header-lastfm {
+.header-last-played {
 	display: flex;
 	align-items: center;
 	gap: 0.75rem;
@@ -605,13 +605,13 @@ div[data-lastfm] .lastfm-meta {
 	text-align: left;
 }
 
-.header-lastfm-cover-link {
+.header-last-played-cover-link {
 	flex-shrink: 0;
 	display: block;
 	line-height: 0;
 }
 
-.header-lastfm-cover {
+.header-last-played-cover {
 	width: 56px;
 	height: 56px;
 	object-fit: cover;
@@ -619,11 +619,11 @@ div[data-lastfm] .lastfm-meta {
 	background-color: var(--backing);
 }
 
-.header-lastfm-cover[hidden] {
+.header-last-played-cover[hidden] {
 	visibility: hidden;
 }
 
-.header-lastfm-text {
+.header-last-played-text {
 	min-width: 13rem;
 	display: flex;
 	flex-direction: column;
@@ -633,7 +633,7 @@ div[data-lastfm] .lastfm-meta {
 	flex-grow: 1;
 }
 
-.header-lastfm-profile {
+.header-last-played-profile {
 	font-family: var(--font-geist-sans);
 	font-size: 0.7rem;
 	font-weight: 600;
@@ -646,7 +646,7 @@ div[data-lastfm] .lastfm-meta {
 	text-overflow: ellipsis;
 }
 
-.header-lastfm-title {
+.header-last-played-title {
 	color: var(--text-accented);
 	text-decoration: none;
 	font-size: 1rem;
@@ -656,11 +656,11 @@ div[data-lastfm] .lastfm-meta {
 	text-overflow: ellipsis;
 }
 
-.header-lastfm-title:hover {
+.header-last-played-title:hover {
 	color: var(--blue);
 }
 
-.header-lastfm-meta {
+.header-last-played-meta {
 	font-size: 0.875rem;
 	opacity: 0.85;
 	white-space: nowrap;
@@ -701,7 +701,7 @@ div[data-lastfm] .lastfm-meta {
 .post-body h4,
 .post-body h5,
 .post-body h6 {
-	font-family: "Figtree", "DejaVu Sans LGC", monospace;
+	font-family: "Lexend", "DejaVu Sans LGC", monospace;
 	font-style: italic;
 	font-synthesis: none;
 	font-weight: 400;

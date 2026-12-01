@@ -1,3 +1,5 @@
+import { resolve } from "node:path";
+import { handleLastPlayed, handleTrackArtwork } from "./lib/navidrome.ts";
 import { getPost, getPosts } from "./lib/posts.ts";
 import { renderIndex, renderPostPage } from "./lib/layout.ts";
 import { bannedCount, isBlocked, loadBans } from "./lib/security.ts";
@@ -90,6 +92,13 @@ Bun.serve({
 		const url = new URL(req.url);
 		let pathname = decodeURIComponent(url.pathname);
 
+		if (req.method === "GET" && pathname === "/api/last-played") {
+			return handleLastPlayed();
+		}
+		if (req.method === "GET" && pathname === "/api/last-played/artwork") {
+			return handleTrackArtwork(url.searchParams.get("id"));
+		}
+
 		if (pathname === "/s.gif") {
 			return handleHit(req, server);
 		}
@@ -110,6 +119,9 @@ Bun.serve({
 		if (pathname === "/") pathname = "/index.html";
 
 		const filePath = `.${pathname}`;
+		if (resolve(filePath) === resolve("lib/navidrome.ts")) {
+			return new Response("Not Found", { status: 404 });
+		}
 
 		try {
 			const stat = await Bun.file(filePath).stat();
